@@ -98,7 +98,7 @@ const Churches: CollectionConfig = {
           type: 'number',
           required: false,
           admin: {
-            readOnly: true,
+            readOnly: false,
           },
         },
         {
@@ -106,7 +106,7 @@ const Churches: CollectionConfig = {
           type: 'number',
           required: false,
           admin: {
-            readOnly: true,
+            readOnly: false,
           },
         },
       ],
